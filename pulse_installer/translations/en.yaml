@@ -1,0 +1,19 @@
+configuration:
+  repository:
+    name: Repository
+    description: The private Pulse repository, for example github.com/hushed-self/pulse
+  branch:
+    name: Branch
+    description: Normally main.
+  github_token:
+    name: GitHub token
+    description: Fine-grained token with read-only access to Contents of the Pulse repository only.
+  passphrase:
+    name: Secrets passphrase
+    description: Only on a new install (restores the encrypted secrets). Cleared from these options after every run.
+  dry_run:
+    name: Dry run
+    description: Show what would change without changing anything. Turn off to install.
+  overwrite_secrets:
+    name: Overwrite secrets
+    description: Replace secrets that already exist with the ones from the encrypted bundle. Normally off.

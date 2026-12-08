@@ -1,5 +1,5 @@
 name: Pulse installer
-version: "1.0.0"
+version: "1.0.1"
 slug: pulse_installer
 description: Installs or updates Pulse (dashboards, packages, wall panel code) from your private GitHub repository.
 url: https://github.com/hushed-self/pulse-installer
