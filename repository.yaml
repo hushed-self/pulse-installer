@@ -1,0 +1,4 @@
+# Home Assistant app repository: add this repository's URL in Settings > Apps > App store > (menu) Repositories.
+name: Pulse installer
+url: https://github.com/hushed-self/pulse-installer
+maintainer: Pulse

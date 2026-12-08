@@ -1,0 +1,28 @@
+name: Pulse installer
+version: "1.0.0"
+slug: pulse_installer
+description: Installs or updates Pulse (dashboards, packages, wall panel code) from your private GitHub repository.
+url: https://github.com/hushed-self/pulse-installer
+arch: [amd64, aarch64]
+startup: once
+boot: manual
+init: false
+hassio_api: true
+hassio_role: homeassistant
+map:
+  - type: homeassistant_config
+    read_only: false
+options:
+  repository: "github.com/hushed-self/pulse"
+  branch: main
+  github_token: ""
+  passphrase: ""
+  dry_run: true
+  overwrite_secrets: false
+schema:
+  repository: str
+  branch: str
+  github_token: password
+  passphrase: password?
+  dry_run: bool
+  overwrite_secrets: bool
